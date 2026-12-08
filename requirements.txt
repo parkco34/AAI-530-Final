@@ -1,0 +1,6 @@
+google-genai
+streamlit
+python-dotenv>=1.0
+pandas
+ipykernel
+matplotlib>=3.8

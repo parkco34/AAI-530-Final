@@ -1,0 +1,11 @@
+# API key (NEVER commit this)
+.env
+
+# Python and notebook noise
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+
+# My own working notes stay local (same as my course repo)
+*notes*
